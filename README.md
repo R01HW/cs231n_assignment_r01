@@ -1,2 +1,2 @@
 # cs231n_assignment_r01
-cs231_assignment, exercise
+cs231n_assignment, exercise
